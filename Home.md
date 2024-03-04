@@ -10,7 +10,7 @@
 </ul>
 <h2>Certifications</h2>
 <h3>Certification Name 1</h3>
-<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQGBAiCO3Sc7sAQN3WoOqQt8pmhfo3Cte6kMMbvrN_Gm85avdBJI971emt_Z1NJrIhf8LhjdJXy_vHL64f3RMDGSyonw_TckoBxbTJknXYe5Tf2qLgCuc9RYF8ZCMV0qfNH8bCdegCPUwp0Mn-6ZlQMtxQiTvAMIXya89yldDBpJLnhSo6HDpeSDNgUU7B/s16000/American%20Society%20for%20Clinical%20Patholohy.jpg" alt="" width="1700" height="1202" /></p>
+<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQGBAiCO3Sc7sAQN3WoOqQt8pmhfo3Cte6kMMbvrN_Gm85avdBJI971emt_Z1NJrIhf8LhjdJXy_vHL64f3RMDGSyonw_TckoBxbTJknXYe5Tf2qLgCuc9RYF8ZCMV0qfNH8bCdegCPUwp0Mn-6ZlQMtxQiTvAMIXya89yldDBpJLnhSo6HDpeSDNgUU7B/s16000/American%20Society%20for%20Clinical%20Patholohy.jpg" alt="" width="responsive" height="responsive" /></p>
 <ul>
 <li><strong>Description:</strong> Brief description of the certification and its significance.</li>
 <li><strong>Issuer:</strong> Name of the organization or institution that issued the certification.</li>
