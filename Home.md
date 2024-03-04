@@ -10,7 +10,7 @@
 </ul>
 <h2>Certifications</h2>
 <h3>Certification Name 1</h3>
-<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjohD2acDk4M7XOVw-5VKVhTGjjPm4Jr3DpsCauW-PrXco9Fbaaorkf5cINT4NKSlKrSkhMqMDiGRqt3WgiJvfRKemQzf7NJoiOGz9PchWgbVJK1w_9TqBaMIVV_51UihHwZphbHmAZSjzo4DUEIGedcrlEJ1LwjOrXGnbVkI7eAa8DdHloRXnAZPTdN-Qo/s16000/AMP%20Certification.png" alt="" width="1200" height="840" /></p>
+<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjohD2acDk4M7XOVw-5VKVhTGjjPm4Jr3DpsCauW-PrXco9Fbaaorkf5cINT4NKSlKrSkhMqMDiGRqt3WgiJvfRKemQzf7NJoiOGz9PchWgbVJK1w_9TqBaMIVV_51UihHwZphbHmAZSjzo4DUEIGedcrlEJ1LwjOrXGnbVkI7eAa8DdHloRXnAZPTdN-Qo/s16000/AMP%20Certification.png" alt="" width="800" height="560" /></p>
 <ul>
 <li><strong>Description:</strong> Brief description of the certification and its significance.</li>
 <li><strong>Issuer:</strong> Name of the organization or institution that issued the certification.</li>
